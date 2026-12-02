@@ -1,10 +1,10 @@
 {
   "schema": "keylight-fw-manifest-v1",
-  "version": 20602,
-  "url": "https://ziadmyassine.github.io/keylight-ota/firmware-2.6.2.bin",
-  "size": 1348176,
-  "sha256": "4fb7bdcdb2d4540da77bdd5db05180e5e57d7cea137ee213c21433d95a254b62",
+  "version": 20603,
+  "url": "https://ziadmyassine.github.io/keylight-ota/firmware-2.6.3.bin",
+  "size": 1348432,
+  "sha256": "dd0f54908437658b799562979ba1c8432a52a10bdc1682816f1e5a0e40203698",
   "rollout_pct": 100,
-  "sig": "MEQCIGst1t1ImH8LJCQQwELqDk2kM2EYobXgamh+0e/ZR6s/AiA6f67fu7/G45jpLOh0v9f1JWB0CMsB0H9QuTSJt1CU9Q==",
+  "sig": "MEUCIA2w061wHLhrO6rXXv6JBO2teb9t/poE0scEhK/aVn7jAiEApum6hsxNRdRGAzuujKTcjLkObcB5UxIFrOSasBqeT3A=",
   "sig_alg": "ecdsa-p256-sha256-der-b64"
 }
